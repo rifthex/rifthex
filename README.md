@@ -83,21 +83,13 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rifthex&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,issues&include_all_commits=false" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifthex&layout=donut&theme=tokyonight&hide_border=true&langs_count=5" alt="Top languages" />
-
-</div>
-
-  OPTIONAL: contribution activity graph (like the example you saw).
-  Remove the arrows around it to enable. It will display your real commit
-  history, so only turn it on once you have genuine activity.
+## 📊 GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rifthex&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" />
+<img src="./github-stats.svg" width="100%" alt="GitHub stats" />
+<br><br>
+<img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution graph" />
 </div>
-
 
 ---
 
