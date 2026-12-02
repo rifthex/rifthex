@@ -87,7 +87,7 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 <div align="center">
 <img src="./github-stats.svg" width="100%" alt="GitHub stats" />
 <br><br>
-<img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution graph" />
+<img src="contrib-heatmap.svg" width="100%" alt="GitHub contribution graph" />
 </div>
 
 ---
