@@ -90,7 +90,6 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 
 </div>
 
-<!--
   OPTIONAL: contribution activity graph (like the example you saw).
   Remove the arrows around it to enable. It will display your real commit
   history, so only turn it on once you have genuine activity.
@@ -98,7 +97,7 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=rifthex&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" />
 </div>
--->
+
 
 ---
 
