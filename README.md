@@ -9,7 +9,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soorajkk1/)
 [![Email](https://img.shields.io/badge/Email-soorajkk597@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soorajkk597@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://security-services1.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://soorajkk-pf.netlify.app)
 [![GitBook](https://img.shields.io/badge/Security_Labs-GitBook-3884FF?style=for-the-badge&logo=gitbook&logoColor=white)](https://sooraj.gitbook.io/rifthex)
 
 </div>
