@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitoring, threat detection and incident response. I work with Splunk, CrowdStrike Falcon and Microsoft Defender, and build Python tools to test how well WAF/WAAP protections hold up against web attacks.
+Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitoring, threat detection and incident response. I work with Splunk, CrowdStrike Falcon and Microsoft Defender, and build VAPT tools to test how well WAF/WAAP protections hold up against web attacks.
 
 - 🛡️ Currently:**Cybersecurity Analyst (SOC)** | SIEM & EDR | D & R | Crowdstrike | Splunk | Defender | CSA (v2) | WAF/WAAP, API security
 - 👨🏻‍💻 Focus areas: **SOC ,Detection engineering, web application security, incident response**
