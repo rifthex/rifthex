@@ -94,7 +94,7 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 
 ## 🤝 Let's Connect
 
-           Open to SOC, security analyst and application security opportunities. Reach out through LinkedIn or email.
+                Open to SOC, security analyst and application security opportunities. Reach out through LinkedIn or email.
 
 <div align="center">
 
