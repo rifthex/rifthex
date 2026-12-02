@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-v2.svg" width="100%" alt="Sooraj KK — Cyber Security Analyst" />
+<img src=".//header-v2.svg" width="100%" alt="Sooraj KK — Cyber Security Analyst" />
 
 <br>
 
@@ -26,7 +26,7 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 - 📍 Based in: **Kerala, India**
 
 <div align="center">
-<img src="./assets/soc-feed.svg" width="100%" alt="Animated SOC alert queue" />
+<img src=".//soc-feed.svg" width="100%" alt="Animated SOC alert queue" />
 </div>
 
 ---
@@ -34,7 +34,7 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 ## 🛠️ Tech Stack
 
 <div align="center">
-<img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, HTML, CSS, PHP, Django, MySQL, Linux, Bash, AWS, Azure" />
+<img src=".//tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, HTML, CSS, PHP, Django, MySQL, Linux, Bash, AWS, Azure" />
 </div>
 
 **Security Operations:** SIEM Monitoring · Incident Response · Alert Triage · Log Analysis · Threat Detection · Threat Hunting · Phishing Analysis · Malware Analysis
@@ -42,13 +42,13 @@ Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitorin
 ### SIEM & EDR
 
 <div align="center">
-<img src="./assets/siem-edr.svg" width="100%" alt="SIEM and EDR tools: Splunk, CrowdStrike Falcon, Microsoft Defender" />
+<img src=".//siem-edr.svg" width="100%" alt="SIEM and EDR tools: Splunk, CrowdStrike Falcon, Microsoft Defender" />
 </div>
 
 ### Security Frameworks
 
 <div align="center">
-<img src="./assets/frameworks.svg" width="100%" alt="Frameworks: MITRE ATT&CK, Cyber Kill Chain, OWASP Top 10" />
+<img src=".//frameworks.svg" width="100%" alt="Frameworks: MITRE ATT&CK, Cyber Kill Chain, OWASP Top 10" />
 </div>
 
 **Security Testing & Network Tools:**
