@@ -20,10 +20,10 @@
 
 Cybersecurity Analyst with hands-on experience in SOC operations, SIEM monitoring, threat detection and incident response. I work with Splunk, CrowdStrike Falcon and Microsoft Defender, and build Python tools to test how well WAF/WAAP protections hold up against web attacks.
 
-- 🔭 Currently: **Product Security Engineer at Prophaze Technologies** (WAF/WAAP, API security, VAPT tooling)
-- 🛡️ Previously: **Cybersecurity Analyst (SOC)**: alert triage, threat hunting, P1/P2 incidents
-- 🌱 Focus areas: **Detection engineering, web application security, incident response**
-- 📍 Based in: **Kerala, India**
+- 🛡️ Currently:**Cybersecurity Analyst (SOC)** | SIEM & EDR | D & R | Crowdstrike | Splunk | Defender | CSA (v2) | WAF/WAAP, API security
+- 👨🏻‍💻 Focus areas: **SOC ,Detection engineering, web application security, incident response**
+- 📍 Based in: **India**
+- 📧 soorajkk597@gmail.com
 
 <div align="center">
 <img src=".//soc-feed.svg" width="100%" alt="Animated SOC alert queue" />
